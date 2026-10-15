@@ -1,5 +1,4 @@
 <h1 align="center">Hi 👋, I'm Damini Garg</h1>
-<h3 align="center">A passionate Data Scientist/Full Stack Developer From India</h3>
 <img align="right" alt="coading" width="300" src="https://cdn.dribbble.com/userupload/9885156/file/original-d7bfc2430843cdcae87274009bb8747f.gif">
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=daminig17&label=Profile%20views&color=0e75b6&style=flat" alt="daminig17" /> </p>
